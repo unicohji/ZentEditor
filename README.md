@@ -22,7 +22,7 @@
 1. Склонируйте репозиторий и перейдите в папку проекта:
    `git clone https://github.com/unicohji/ZentEditor && cd ZentEditor`
 2. Выдайте права на выполнение и запустите скрипт (сборка `libzentcore.so` выполнится автоматически):
-   `chmod +x zen.sh && sudo ./zent.sh`
+   `chmod +x zent.sh && sudo ./zent.sh`
 
 ### Основные разделы меню
 
@@ -45,7 +45,7 @@
 1. Clone the repository and enter the directory:
    `git clone https://github.com/unicohji/ZentEditor && cd ZentEditor`
 2. Make the launcher executable and run it (`libzentcore.so` will be compiled automatically):
-   `chmod +x zen.sh && sudo ./zent.sh`
+   `chmod +x zent.sh && sudo ./zent.sh`
 
 ### Menu overview
 
@@ -68,7 +68,7 @@ A **ZentEditor** egy parancssori testreszabó segédprogram FurrOS és Arch alap
 1. Klónozza a tárolót és lépjen be a könyvtárba:
    `git clone https://github.com/unicohji/ZentEditor && cd ZentEditor`
 2. Adjon futtatási jogot az indítófájlnak (a `libzentcore.so` fordítása automatikusan megtörténik):
-   `chmod +x zen.sh && sudo ./zent.sh`
+   `chmod +x zent.sh && sudo ./zent.sh`
 
 ### Fő menüpontok
 
