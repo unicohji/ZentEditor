@@ -11,7 +11,7 @@
 
 ---
 
-## Русский
+## Русский🇷🇺
 
 **ZentEditor** — консольная утилита кастомизации FurrOS и дистрибутивов на основе Arch Linux: замена спрайтов в загрузчике `FurrBoot` (конвертация в `.qoi` через ядро на C), установка живых видео-обоев через `ffmpeg`, настройка параметров в `config.json` и выполнение пользовательских сценариев на Bash и Python.
 
@@ -34,7 +34,7 @@
 
 ---
 
-## English
+## English🇬🇧
 
 **ZentEditor** is a command-line customization utility for FurrOS and Arch-based Linux distributions: replacing `FurrBoot` sprites (`.qoi` conversion via a C shared core), setting up live video wallpapers with `ffmpeg`, managing settings in `config.json`, and executing custom Bash and Python snippets.
 
@@ -57,7 +57,7 @@
 
 ---
 
-## Magyar
+## Magyar🇭🇺
 
 A **ZentEditor** egy parancssori testreszabó segédprogram FurrOS és Arch alapú Linux rendszerekhez: a `FurrBoot` sprite-ok cseréje (`.qoi` konverzió C magon keresztül), élő videó háttérképek beállítása `ffmpeg` használatával, konfiguráció kezelése a `config.json` fájlban, valamint egyéni Bash és Python kódok futtatása.
 
