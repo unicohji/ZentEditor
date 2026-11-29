@@ -3,9 +3,9 @@
   <h1>ZentEditor</h1>
   <p><b>Версия / Version / Verzió: v0.20.1</b></p>
   <p>
-    <a href="#русский">Русский</a> •
-    <a href="#english">English</a> •
-    <a href="#magyar">Magyar</a>
+    <a href="#русский">Русский🇷🇺</a> •
+    <a href="#english">English🇬🇧</a> •
+    <a href="#magyar">Magyar🇭🇺</a>
   </p>
 </div>
 
