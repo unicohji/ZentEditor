@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="logo.jpg" alt="ZenEditor" width="128" />
+  <img src="logo.jpg" alt="ZentEditor" width="128" />
   <h1>ZenEditor</h1>
   <p><b>Версия / Version / Verzió: v0.20.1</b></p>
   <p>
@@ -13,7 +13,7 @@
 
 ## Русский
 
-**ZenEditor** — консольная утилита кастомизации FurrOS и дистрибутивов на основе Arch Linux: замена спрайтов в загрузчике `FurrBoot` (конвертация в `.qoi` через ядро на C), установка живых видео-обоев через `ffmpeg`, настройка параметров в `config.json` и выполнение пользовательских сценариев на Bash и Python.
+**ZentEditor** — консольная утилита кастомизации FurrOS и дистрибутивов на основе Arch Linux: замена спрайтов в загрузчике `FurrBoot` (конвертация в `.qoi` через ядро на C), установка живых видео-обоев через `ffmpeg`, настройка параметров в `config.json` и выполнение пользовательских сценариев на Bash и Python.
 
 > **Внимание:** Это ранняя версия (`v0.20.1`). Программа работает с системными разделами (`/boot/efi`) и бинарными файлами загрузчика. Перед использованием убедитесь, что включено автоматическое резервное копирование (`.bak`).
 
@@ -36,7 +36,7 @@
 
 ## English
 
-**ZenEditor** is a command-line customization utility for FurrOS and Arch-based Linux distributions: replacing `FurrBoot` sprites (`.qoi` conversion via a C shared core), setting up live video wallpapers with `ffmpeg`, managing settings in `config.json`, and executing custom Bash and Python snippets.
+**ZentEditor** is a command-line customization utility for FurrOS and Arch-based Linux distributions: replacing `FurrBoot` sprites (`.qoi` conversion via a C shared core), setting up live video wallpapers with `ffmpeg`, managing settings in `config.json`, and executing custom Bash and Python snippets.
 
 > **Note:** This is an early release (`v0.20.1`). The utility modifies system partitions (`/boot/efi`) and bootloader binaries. Keep automatic `.bak` backups enabled before applying changes.
 
@@ -59,7 +59,7 @@
 
 ## Magyar
 
-A **ZenEditor** egy parancssori testreszabó segédprogram FurrOS és Arch alapú Linux rendszerekhez: a `FurrBoot` sprite-ok cseréje (`.qoi` konverzió C magon keresztül), élő videó háttérképek beállítása `ffmpeg` használatával, konfiguráció kezelése a `config.json` fájlban, valamint egyéni Bash és Python kódok futtatása.
+A **ZentEditor** egy parancssori testreszabó segédprogram FurrOS és Arch alapú Linux rendszerekhez: a `FurrBoot` sprite-ok cseréje (`.qoi` konverzió C magon keresztül), élő videó háttérképek beállítása `ffmpeg` használatával, konfiguráció kezelése a `config.json` fájlban, valamint egyéni Bash és Python kódok futtatása.
 
 > **Figyelem:** Ez egy korai verzió (`v0.20.1`). A program rendszerpartíciókat (`/boot/efi`) és rendszerbetöltő fájlokat módosít. Használat előtt hagyja bekapcsolva az automatikus `.bak` biztonsági mentést.
 
