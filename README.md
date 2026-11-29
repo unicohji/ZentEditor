@@ -20,7 +20,7 @@
 ### Как запустить
 
 1. Склонируйте репозиторий и перейдите в папку проекта:
-   `git clone https://github.com && cd ZenEditor`
+   `git clone https://github.com/unicohji/ZenEditor && cd ZenEditor`
 2. Выдайте права на выполнение и запустите скрипт (сборка `libzencore.so` выполнится автоматически):
    `chmod +x zen.sh && sudo ./zen.sh`
 
@@ -43,7 +43,7 @@
 ### Quick start
 
 1. Clone the repository and enter the directory:
-   `git clone https://github.com && cd ZenEditor`
+   `git clone https://github.com/unicohji/ZenEditor && cd ZenEditor`
 2. Make the launcher executable and run it (`libzencore.so` will be compiled automatically):
    `chmod +x zen.sh && sudo ./zen.sh`
 
@@ -66,7 +66,7 @@ A **ZenEditor** egy parancssori testreszabó segédprogram FurrOS és Arch alap�
 ### Indítás
 
 1. Klónozza a tárolót és lépjen be a könyvtárba:
-   `git clone https://github.com && cd ZenEditor`
+   `git clone https://github.com/unicohji/ZenEditor && cd ZenEditor`
 2. Adjon futtatási jogot az indítófájlnak (a `libzencore.so` fordítása automatikusan megtörténik):
    `chmod +x zen.sh && sudo ./zen.sh`
 
