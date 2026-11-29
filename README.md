@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="logo.png" alt="ZenEditor" width="128" />
+  <img src="logo.jpg" alt="ZenEditor" width="128" />
   <h1>ZenEditor</h1>
   <p><b>Версия / Version / Verzió: v0.20.1</b></p>
   <p>
