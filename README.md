@@ -1,6 +1,6 @@
 <div align="center">
   <img src="logo.jpg" alt="ZentEditor" width="128" />
-  <h1>ZenEditor</h1>
+  <h1>ZentEditor</h1>
   <p><b>Версия / Version / Verzió: v0.20.1</b></p>
   <p>
     <a href="#русский">Русский</a> •
