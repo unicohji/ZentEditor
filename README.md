@@ -18,7 +18,7 @@
 
 ### Как запустить
 
-* **Linux:** `git clone https://github.com && cd ZentEditor && chmod +x zent.sh && sudo -E ./zent.sh`
+* **Linux:** `git clone https://github.com/unicohji/zenteditor && cd ZentEditor && chmod +x zent.sh && sudo -E ./zent.sh`
 * **Windows 10/11 `[EXP]`:** запустите `zent.bat` от имени Администратора.
 
 ---
@@ -29,7 +29,7 @@
 
 ### Quick start
 
-* **Linux:** `git clone https://github.com && cd ZentEditor && chmod +x zent.sh && sudo -E ./zent.sh`
+* **Linux:** `git clone https://github.com/unicohji/zenteditor && cd ZentEditor && chmod +x zent.sh && sudo -E ./zent.sh`
 * **Windows 10/11 `[EXP]`:** Run `zent.bat` with Administrator privileges.
 
 ---
@@ -40,7 +40,7 @@ A **ZentEditor** egy platformfüggetlen, hibrid TUI felületű testreszabó seg�
 
 ### Indítás
 
-* **Linux:** `git clone https://github.com && cd ZentEditor && chmod +x zent.sh && sudo -E ./zent.sh`
+* **Linux:** `git clone https://github.com/unicohji/zenteditor && cd ZentEditor && chmod +x zent.sh && sudo -E ./zent.sh`
 * **Windows 10/11 `[EXP]`:** Futtassa a `zent.bat` fájlt rendszergazdaként.
 
 ---
