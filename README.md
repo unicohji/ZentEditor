@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="logo.jpg" alt="ZentEditor" width="128" />
+  <img src="assets/logo.jpg" alt="ZentEditor" width="128" />
   <h1>ZentEditor</h1>
   <p><b>Версия / Version / Verzió: v0.24.0</b></p>
   <p>
@@ -18,7 +18,7 @@
 
 ### Как запустить
 
-* **Linux:** `git clone https://github.com/unicohji/zenteditor && cd ZentEditor && chmod +x zent.sh && sudo -E ./zent.sh`
+* **Linux:** `git clone https://github.com/unicohji/ZentEditor && cd ZentEditor && chmod +x zent.sh && sudo -E ./zent.sh`
 * **Windows 10/11 `[EXP]`:** запустите `zent.bat` от имени Администратора.
 
 ---
@@ -29,7 +29,7 @@
 
 ### Quick start
 
-* **Linux:** `git clone https://github.com/unicohji/zenteditor && cd ZentEditor && chmod +x zent.sh && sudo -E ./zent.sh`
+* **Linux:** `git clone https://github.com/unicohji/ZentEditor && cd ZentEditor && chmod +x zent.sh && sudo -E ./zent.sh`
 * **Windows 10/11 `[EXP]`:** Run `zent.bat` with Administrator privileges.
 
 ---
@@ -40,7 +40,7 @@ A **ZentEditor** egy platformfüggetlen, hibrid TUI felületű testreszabó seg�
 
 ### Indítás
 
-* **Linux:** `git clone https://github.com/unicohji/zenteditor && cd ZentEditor && chmod +x zent.sh && sudo -E ./zent.sh`
+* **Linux:** `git clone https://github.com/unicohji/ZentEditor && cd ZentEditor && chmod +x zent.sh && sudo -E ./zent.sh`
 * **Windows 10/11 `[EXP]`:** Futtassa a `zent.bat` fájlt rendszergazdaként.
 
 ---
@@ -49,19 +49,19 @@ A **ZentEditor** egy platformfüggetlen, hibrid TUI felületű testreszabó seg�
 
 ### FurrOS
 <p align="center">
-  <img src="FurrOS_screenshot3.png" width="48%" alt="FurrOS TUI" />
-  <img src="FurrOS_screenshot1.png" width="48%" alt="FurrOS Fastfetch" />
+  <img src="assets/FurrOS_screenshot3.png" width="48%" alt="FurrOS TUI" />
+  <img src="assets/FurrOS_screenshot1.png" width="48%" alt="FurrOS Fastfetch" />
 </p>
 <p align="center">
-  <img src="FurrOS_screenshot2.png" width="55%" alt="FurrOS System Info" />
+  <img src="assets/FurrOS_screenshot2.png" width="55%" alt="FurrOS System Info" />
 </p>
 
 ### Linux Mint
 <p align="center">
-  <img src="Mint_screenshot.png" width="60%" alt="Linux Mint TUI" />
+  <img src="assets/Mint_screenshot.png" width="60%" alt="Linux Mint TUI" />
 </p>
 
 ### Windows 10 / 11 `[EXP]`
 <p align="center">
-  <img src="Windows_Screenshot.png" width="60%" alt="Windows 10 TUI" />
+  <img src="assets/Windows_Screenshot.png" width="60%" alt="Windows 10 TUI" />
 </p>
