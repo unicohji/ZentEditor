@@ -1,11 +1,12 @@
 <div align="center">
   <img src="logo.jpg" alt="ZentEditor" width="128" />
   <h1>ZentEditor</h1>
-  <p><b>Версия / Version / Verzió: v0.23.1</b></p>
+  <p><b>Версия / Version / Verzió: v0.24.0</b></p>
   <p>
     <a href="#русский">Русский🇷🇺</a> •
     <a href="#english">English🇬🇧</a> •
-    <a href="#magyar">Magyar🇭🇺</a>
+    <a href="#magyar">Magyar🇭🇺</a> •
+    <a href="#screenshots">Screenshots📸</a>
   </p>
 </div>
 
@@ -13,73 +14,54 @@
 
 ## Русский🇷🇺
 
-**ZentEditor** — низкоуровневая утилита с гибридным TUI-интерфейсом для глубокой кастомизации **FurrOS** и дистрибутивов на основе Arch Linux: патч спрайтов в загрузчике `FurrBoot` (конвертация в `.qoi` через ядро на C), точечная замена ассетов ОС, автоприменение живых видео-обоев через `ffmpeg`, кастомизация `fastfetch`, проверка цельности файлов по `SHA-256` и экспериментальный прозрачный Verbose HUD.
-
-> **Внимание:** Утилита работает с системными разделами (`/boot/efi`) и бинарными файлами загрузчика. Перед использованием убедитесь, что включено автоматическое резервное копирование (`.bak`).
+**ZentEditor** — кроссплатформенная утилита с гибридным TUI-интерфейсом для кастомизации **Linux** (FurrOS, Linux Mint, Ubuntu, Arch Linux, Fedora, NixOS) и **Windows 10/11** `[EXP]`. Включает динамическое определение ОС, патч спрайтов `FurrBoot`, живые видео-обои, настройку `fastfetch`, менеджер пакетов `pacman`, сетевой экран `Network & Privacy Guard` и откат изменений из резервных копий `.bak`.
 
 ### Как запустить
 
-1. Склонируйте репозиторий и перейдите в папку проекта:
-   `git clone https://github.com/unicohji/ZentEditor && cd ZentEditor`
-2. Выдайте права на выполнение и запустите скрипт (сборка `libzentcore.so` выполнится автоматически):
-   `chmod +x zent.sh && sudo -E ./zent.sh`
-
-### Основные разделы меню
-
-* **Гибридный TUI и проверка цельности:** навигация стрелками (`↑/↓` + `Enter`), живые индикаторы статуса (`INT`, `BAK`, `EXP`, `EFI`), сверка контрольных сумм `SHA-256` и загрузка ASCII-баннера из `assets/`.
-* **Замена спрайтов (Загрузчик / ОС / Оба сразу):** конвертация `.png`/`.jpg` в `.qoi` для 7 слотов `furrboot.efi` и точечная замена отдельных `.png` или целых паков (`Lapa`, `Mascot`, `Pixie`) с авто-масштабированием.
-* **Живые видео-обои:** перекодировка видео в `H.264` (`yuv420p`, без звука) и автоматическое применение на рабочий стол KDE Plasma.
-* **Настройка `fastfetch`:** смена ASCII-логотипа, подписи, названия ОС, версии ядра, оболочки, терминала и железа из единого меню.
-* **Перезагрузка и своя опция:** прямой ребут в UEFI / загрузчик / Root-режим, а также выполнение пользовательского кода на `Bash` или `Python`.
-* **Experimental (включается в Options):** тихий монохромный Verbose HUD поверх экрана без фона (`zent.log` или системный поток `journalctl`) и загрузка в **ZentOS [alpha]** на реальном железе через UEFI `BootNext`.
-* **Откат изменений:** восстановление оригинальных файлов из резервных копий `.bak`.
+* **Linux:** `git clone https://github.com && cd ZentEditor && chmod +x zent.sh && sudo -E ./zent.sh`
+* **Windows 10/11 `[EXP]`:** запустите `zent.bat` от имени Администратора.
 
 ---
 
 ## English🇬🇧
 
-**ZentEditor** is a low-level hybrid TUI customization suite for **FurrOS** and Arch-based Linux distributions: patching `FurrBoot` bootloader sprites (`.qoi` conversion via a C shared core), granular OS sprite replacement, auto-applied live video wallpapers via `ffmpeg`, unified `fastfetch` customization, `SHA-256` file integrity verification, and an experimental transparent Verbose HUD.
-
-> **Note:** The utility modifies system partitions (`/boot/efi`) and bootloader binaries. Keep automatic `.bak` backups enabled before applying changes.
+**ZentEditor** is a cross-platform hybrid TUI customization suite for **Linux** (FurrOS, Linux Mint, Ubuntu, Arch Linux, Fedora, NixOS) and **Windows 10/11** `[EXP]`. Features dynamic OS detection, `FurrBoot` sprite patching, multi-DE live video wallpapers, `fastfetch` customization, an interactive `pacman` manager, `Network & Privacy Guard`, and one-click `.bak` restoration.
 
 ### Quick start
 
-1. Clone the repository and enter the directory:
-   `git clone https://github.com/unicohji/ZentEditor && cd ZentEditor`
-2. Make the launcher executable and run it (`libzentcore.so` will be compiled automatically):
-   `chmod +x zent.sh && sudo -E ./zent.sh`
-
-### Menu overview
-
-* **Hybrid TUI & Integrity Check:** Arrow-key navigation (`↑/↓` + `Enter`), live status badges (`INT`, `BAK`, `EXP`, `EFI`), `SHA-256` checksum verification, and ASCII banner loading from `assets/`.
-* **Sprite Patcher (Bootloader / OS / Both):** Convert `.png`/`.jpg` images to `.qoi` for 7 `furrboot.efi` slots and replace individual `.png` files or entire packs (`Lapa`, `Mascot`, `Pixie`) with auto-scaling.
-* **Live Video Wallpapers:** Transcode video files to `H.264` (`yuv420p`, audio stripped) and automatically apply them to KDE Plasma.
-* **Customize `fastfetch`:** Edit ASCII logo, tagline, OS name, kernel version, shell, terminal, and hardware info from a single menu.
-* **Reboot & Custom Option:** Direct reboot to UEFI / Bootloader / Root rescue shell, plus an integrated `Bash` and `Python` snippet runner.
-* **Experimental (enable in Options):** Frameless transparent monochrome Verbose HUD overlay (`zent.log` or system `journalctl` stream) and real-hardware boot into **ZentOS [alpha]** via UEFI `BootNext`.
-* **Restore:** Revert modified files from `.bak` backups.
+* **Linux:** `git clone https://github.com && cd ZentEditor && chmod +x zent.sh && sudo -E ./zent.sh`
+* **Windows 10/11 `[EXP]`:** Run `zent.bat` with Administrator privileges.
 
 ---
 
 ## Magyar🇭🇺
 
-A **ZentEditor** egy hibrid TUI felületű, alacsonyszintű testreszabó segédprogram **FurrOS** és Arch alapú Linux rendszerekhez: a `FurrBoot` rendszerbetöltő sprite-jainak cseréje (`.qoi` konverzió C magon keresztül), egyedi rendszer-sprite csere, automatikus élő videó háttérképek `ffmpeg` használatával, egységes `fastfetch` testreszabás, `SHA-256` fájl-épség ellenőrzés és kísérleti átlátszó Verbose HUD.
-
-> **Figyelem:** A program rendszerpartíciókat (`/boot/efi`) és rendszerbetöltő fájlokat módosít. Használat előtt hagyja bekapcsolva az automatikus `.bak` biztonsági mentést.
+A **ZentEditor** egy platformfüggetlen, hibrid TUI felületű testreszabó segédprogram **Linux** (FurrOS, Linux Mint, Ubuntu, Arch Linux, Fedora, NixOS) és **Windows 10/11** `[EXP]` rendszerekhez. Dinamikus OS-felismerést, `FurrBoot` sprite-cserét, élő videó háttérképeket, `fastfetch` testreszabást, interaktív `pacman` kezelőt, `Network & Privacy Guard`-ot és `.bak` mentésekből történő visszaállítást biztosít.
 
 ### Indítás
 
-1. Klónozza a tárolót és lépjen be a könyvtárba:
-   `git clone https://github.com/unicohji/ZentEditor && cd ZentEditor`
-2. Adjon futtatási jogot az indítófájlnak (a `libzentcore.so` fordítása automatikusan megtörténik):
-   `chmod +x zent.sh && sudo -E ./zent.sh`
+* **Linux:** `git clone https://github.com && cd ZentEditor && chmod +x zent.sh && sudo -E ./zent.sh`
+* **Windows 10/11 `[EXP]`:** Futtassa a `zent.bat` fájlt rendszergazdaként.
 
-### Fő menüpontok
+---
 
-* **Hibrid TUI és fájl-épség ellenőrzés:** Nyílbillentyűs navigáció (`↑/↓` + `Enter`), élő állapotjelzők (`INT`, `BAK`, `EXP`, `EFI`), `SHA-256` ellenőrzés és ASCII logó betöltése az `assets/` mappából.
-* **Sprite-ok cseréje (Rendszerbetöltő / OS / Mindkettő):** `.png`/`.jpg` képek konvertálása `.qoi` formátumba a `furrboot.efi` 7 helyére, valamint egyedi `.png` fájlok vagy teljes csomagok (`Lapa`, `Mascot`, `Pixie`) cseréje automatikus átméretezéssel.
-* **Élő videó háttérképek:** Videófájlok átkódolása `H.264` (`yuv420p`, hang nélkül) formátumba és azonnali alkalmazása KDE Plasma alatt.
-* **`fastfetch` testreszabása:** ASCII logó, felirat, OS név, kernel verzió, shell, terminál és hardver adatok módosítása egyetlen menüből.
-* **Újraindítás és egyéni opció:** Közvetlen újraindítás UEFI / rendszerbetöltő / Root módba, valamint saját `Bash` vagy `Python` kód futtatása.
-* **Experimental (az Options menüben kapcsolható be):** Átlátszó, keret nélküli monokróm Verbose HUD (`zent.log` vagy rendszer `journalctl`) és valódi hardveres indítás a **ZentOS [alpha]** rendszerbe UEFI `BootNext` segítségével.
-* **Visszaállítás:** Az eredeti fájlok helyreállítása a `.bak` biztonsági mentésekből.
+## Screenshots📸
+
+### FurrOS
+<p align="center">
+  <img src="FurrOS_screenshot3.png" width="48%" alt="FurrOS TUI" />
+  <img src="FurrOS_screenshot1.png" width="48%" alt="FurrOS Fastfetch" />
+</p>
+<p align="center">
+  <img src="FurrOS_screenshot2.png" width="55%" alt="FurrOS System Info" />
+</p>
+
+### Linux Mint
+<p align="center">
+  <img src="Mint_screenshot.png" width="60%" alt="Linux Mint TUI" />
+</p>
+
+### Windows 10 / 11 `[EXP]`
+<p align="center">
+  <img src="Windows_Screenshot.png" width="60%" alt="Windows 10 TUI" />
+</p>
